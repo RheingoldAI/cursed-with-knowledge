@@ -1,0 +1,11 @@
+# Never commit credentials
+claude_desktop_config.json
+.env
+*.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
